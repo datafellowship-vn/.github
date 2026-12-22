@@ -1,4 +1,4 @@
-# Data Engineering Fellowship Vietnam
+# Data Fellowship Vietnam
 
 A community-driven initiative empowering aspiring data engineers
 through structured learning, hands-on projects, and mentorship.
